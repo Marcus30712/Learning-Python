@@ -5,7 +5,7 @@
 
 리아 교수와 하루 5~10분, 휴대폰 브라우저에서 Python을 첫 코드부터 데이터 시각화까지 배우는 무료 학습 웹앱이에요. 설치 없이 브라우저 안에서 코드가 실행되고 바로 채점돼요.
 
-**▶ [앱 바로 열기](https://fullcharge13.github.io/Learning-Python/)** · 무료 · 회원가입 없음 · 한국어 / English
+**▶ [앱 바로 열기](https://marcus30712.github.io/Learning-Python/)** · 무료 · 회원가입 없음 · 한국어 / English
 
 <p align="center"><img src="docs/img/card-01.png" alt="카드 1: 하루 10분, 폰으로 배우는 파이썬 — 홈 화면과 리아 교수" width="100%"></p>
 <p align="center"><img src="docs/img/card-02.png" alt="카드 2: 진짜 코드를 쓰고 바로 채점 — 17장 · 레슨 136 · 문제 1,025" width="49%"> <img src="docs/img/card-03.png" alt="카드 3: 파이의 텃밭(주문 29개)과 경비실(보안 사건 60개)" width="49%"><br><img src="docs/img/card-04.png" alt="카드 4: 프로젝트 공방 작품 5개와 레벨·상점(의상 13벌)" width="49%"> <img src="docs/img/card-05.png" alt="카드 5: 지금 바로 시작 — 주소와 홈 화면에 추가 방법" width="49%"></p>
@@ -35,7 +35,7 @@
 
 ## 시작하기
 
-1. 휴대폰에서 **[앱 열기](https://fullcharge13.github.io/Learning-Python/)**
+1. 휴대폰에서 **[앱 열기](https://marcus30712.github.io/Learning-Python/)**
 2. 앱처럼 두기: 아이폰은 사파리 → 공유 → 「홈 화면에 추가」, 안드로이드는 크롬 메뉴(⋮) → 「홈 화면에 추가」
 3. 한 번 열면 오프라인에서도 돼요. 진도는 그 휴대폰에만 저장되니, 바꾸기 전에는 설정의 「저장 내보내기」로 옮겨요.
 
