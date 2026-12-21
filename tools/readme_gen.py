@@ -629,7 +629,7 @@ def build(d):
                           "quests": n_quests, "items": n_items, "version": version}
 
 
-APP_URL = "https://fullcharge13.github.io/Learning-Python/"  # gh-pages 배포 주소
+APP_URL = "https://marcus30712.github.io/Learning-Python/"  # gh-pages 배포 주소
 # 만드는 파일과 docs/ 문서 제목(README는 제목을 build에서 씀)
 FILES = {"README.md": "", "README.en.md": "", "docs/curriculum.md": "장별 레슨 표",
          "docs/play.md": "배운 걸로 놀기: 텃밭 · 경비실 · 공방 · 레벨과 상점", "docs/develop.md": "개발 안내"}

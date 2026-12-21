@@ -154,3 +154,13 @@ def test_korean_readme_has_no_english_blurb():
     files, _ = _all(_data())
     assert "> **English**" not in files["README.md"]
     assert "Open the app" not in files["README.md"]
+
+
+def test_addresses_point_to_current_owner():
+    # 2026-12-21 저장소를 Marcus30712 계정으로 옮김: 만든 문서 어디에도 옛 계정 주소가 남지 않는다
+    assert readme_gen.APP_URL == "https://marcus30712.github.io/Learning-Python/"
+    files, _ = _all(_data())
+    for name, text in files.items():
+        assert "fullcharge13" not in text.lower(), name
+    assert "marcus30712.github.io/Learning-Python/" in files["README.md"]
+    assert "marcus30712.github.io/Learning-Python/" in files["README.en.md"]

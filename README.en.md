@@ -5,7 +5,7 @@
 
 A free Python course for your phone. In 5–10 minutes a day with Professor Ria, you go from your first `print` to data charts across 17 chapters. Your code runs and gets graded right in the browser, with nothing to install.
 
-**▶ [Open the app](https://fullcharge13.github.io/Learning-Python/)** · Free · No sign-up · Korean / English
+**▶ [Open the app](https://marcus30712.github.io/Learning-Python/)** · Free · No sign-up · Korean / English
 
 <p align="center"><img src="docs/img/card-en-01.png" alt="Card 1: 10 minutes a day, Python on your phone" width="100%"></p>
 <p align="center"><img src="docs/img/card-en-02.png" alt="Card 2: Write real code and get graded right away" width="49%"> <img src="docs/img/card-en-03.png" alt="Card 3: Pi's Garden and the Guard Room" width="49%"><br><img src="docs/img/card-en-04.png" alt="Card 4: Project Workshop, levels and shop" width="49%"> <img src="docs/img/card-en-05.png" alt="Card 5: Start now, and add it to your Home Screen" width="49%"></p>
@@ -37,7 +37,7 @@ Details for each space: [docs/play.md](docs/play.md) (in Korean)
 
 ## Getting started
 
-1. On your phone, **[open the app](https://fullcharge13.github.io/Learning-Python/)**. It follows your phone's language; switch any time under *Settings → Language*.
+1. On your phone, **[open the app](https://marcus30712.github.io/Learning-Python/)**. It follows your phone's language; switch any time under *Settings → Language*.
 2. Keep it like an app: on iPhone, Safari → Share → “Add to Home Screen”; on Android, Chrome menu (⋮) → “Add to Home screen”.
 3. Once opened, it works offline. Progress lives only on that phone, so use *Export save* in Settings before you switch phones.
 
