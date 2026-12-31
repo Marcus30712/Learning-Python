@@ -1,0 +1,71 @@
+# HANDOVER_TO_CHATGPT — Learning-Python
+
+> Claude → ChatGPT 개발환경 이전을 위한 인계 문서입니다. 작성일 2026-12-31.
+> 조사 기준 커밋: `5961d388e365726f64666b5cc729c6806eef8ecb` (`main`, 2026-12-21T12:48:43Z). 이 커밋의 파일과 GitHub 기록, 그리고 이날 실제로 실행한 결과만 적었습니다.
+> 확인하지 못한 것은 **미확인**, 실행하지 않은 것은 **NOT RUN**으로 적었습니다.
+
+## 30초 요약
+
+- **무엇**: 리아와 파이썬! (Learning-Python) — 휴대폰 브라우저에서 Python을 배우는 무료 학습 웹앱(한국어·영어)
+- **어디**: https://github.com/Marcus30712/Learning-Python · https://marcus30712.github.io/Learning-Python/
+- **지금**: v0.22.1 (앱 2026-11-29 배포, 그 뒤 문서만 변경). 열린 PR·이슈 없음. 기준 커밋 `5961d38`.
+- **상태**: PARTIAL — 일부 자료 또는 검증이 미완료
+- **가장 급한 것**: 라이선스 결정
+
+## 먼저 읽을 것 (이 순서로)
+
+1. 이 문서
+2. `README.md`
+3. `docs/develop.md`(명령과 폴더)
+4. `docs/lesson-writing-guide.md`(레슨을 쓰는 형식)
+5. `docs/curriculum.md`(장별 레슨 표)
+6. `docs/device-checklist.md`
+7. `LOG.md`의 「한눈에 보기」 표
+
+## 일을 시작하는 순서
+
+1. `docs/develop.md`와 `docs/lesson-writing-guide.md`를 읽는다
+2. `npm install` 뒤 `npm test`, `python3 tests/content.py --full 17`
+3. 레슨을 고치면 `data/` 표만 고치고 `python3 tools/readme_gen.py`로 문서를 다시 만든다
+4. 끝내기 전에 `python3 tools/readme_gen.py --check`
+
+## 꼭 지킬 것
+
+- README와 `docs/curriculum.md`·`play.md`·`develop.md`를 손으로 고치지 않는다
+- 실행해 보지 않은 예제 코드를 「검증됨」으로 적지 않는다
+- 저장 형식을 바꾸면 옛 저장 옮기기 테스트를 함께
+- 라이선스 문구를 임의로 붙이지 않는다
+
+## 자주 쓰는 명령
+
+```bash
+npm install                                  # 처음 한 번
+npm test                                     # 규칙 단위 테스트
+python3 -m pytest tests/py -q                # 채점기
+python3 tests/content.py --full 17           # 레슨 85개 정답 코드 검증
+python3 tests/content.py --lang en --full 17 # 영어 레슨
+python3 tests/lesson_parity.py && python3 tests/i18n_coverage.py
+python3 build.py                             # dist/ 만들기
+python3 tests/build_test.py && python3 tests/grader_browser.py && python3 tests/flow.py   # Playwright 필요
+python3 tools/readme_gen.py --check          # README가 데이터와 맞는지
+```
+
+## 소유자와 일하는 방법
+
+- 소유자는 프로그래머가 아닙니다. **한국어, 일상적인 말**로 설명하고, 기술 용어는 처음 나올 때 풀어 씁니다.
+- 승인 단어는 둘입니다. **「커밋」** = 작업 브랜치에 저장까지. **「푸시」** = GitHub에 올리고 PR을 열어 `main`에 합쳐 사이트에 반영하는 것까지 한 번에. PR은 기록으로 남깁니다.
+- 커밋, 푸시, 합치기, 배포, 삭제, 되돌릴 수 없는 일은 **하기 전에 묻습니다.** 승인 한 번은 한 가지 일에만 해당합니다.
+- 브랜치 삭제, 커밋 히스토리 다시 쓰기, 강제 푸시는 하지 않습니다.
+- 확인하지 않은 것을 「됐다」고 말하지 않습니다. 실행한 테스트와 문서에 적힌 기록을 구분해서 말합니다.
+
+## 아직 확인되지 않은 것
+
+- 저장소 자체(코드·레슨·그림): 미확인 — 라이선스가 없으면 기본적으로 저작권자에게 모든 권리가 있습니다. 재사용·상업 이용이 가능하다고 보지 않습니다.
+- Pyodide: 확인(문서 기준). 배포물에 고지 파일을 싣는지는 확인하지 않음 → 미확인
+- 바이트 경제 30일: NOT RUN
+- WebKit(사파리 엔진) 확인: BLOCKED
+- 실제 휴대폰(아이폰·안드로이드) 확인: NOT RUN
+
+## 이 저장소 밖의 자료
+
+8개 저장소를 함께 다루는 통합 문서(`MASTER_PROJECT_PLAN.md`, `CHATGPT_PROJECT_GUIDE.md`, `DEVELOPMENT_WORKFLOW.md`, `CROSS_PROJECT_DEPENDENCIES.md`, `GLOBAL_SECURITY_POLICY.md`, `GLOBAL_LICENSE_POLICY.md`, `CHATGPT_HANDOVER_CHECKLIST.md`, `CHATGPT_HANDOVER_SUMMARY.md`)는 소유자가 따로 가지고 있는 **통합 인계 묶음**에 있습니다.
